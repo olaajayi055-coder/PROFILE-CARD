@@ -1,0 +1,93 @@
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #c0b2b2;
+    padding-top: 50px;
+
+}
+.big-container{
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    max-width: 350px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    gap: 30x;
+}
+.profile-header{
+    position: relative;
+    margin-bottom: 15px;
+}
+.profile-pic{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: fill;
+    border: 3px solid #fff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+.profle-name{
+    font-size: 20px;
+    font-weight: bold;
+    margin: 10px 0 5px 0;
+    color: #333;
+}
+.profile-handle{
+    font-size: 14px;
+    color: #888;
+    margin: 0 0 10px 0;
+}
+.stats{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+    margin top: 20px;
+    gap: 50px;
+}
+.stat-item{
+    text-align: center;
+}
+.stat-number{
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+.stat-label{
+    font-size: 12px;
+    color: #888;
+    text-transform: uppercase;
+}
+.send-message{
+    background-color: #26beb4;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 10px 25px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-bottom: 10px 0;
+    transition: background-color: 0.3s ease;
+    justify-content: center;
+}
+.more-link{
+    color: #888;
+    font-size: 14px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+}
+.more-link:hover{
+    text-decoration: underline;
+}
+.actions{
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
